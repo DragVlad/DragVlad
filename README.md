@@ -4,7 +4,7 @@
 name: Vladislav
 location: Russia
 education: Master's student @ MEPhI (Software Engineering)
-work: System Administrator @ Sberbank
+work: System Administrator
 focus: DevOps / SRE
 ```
 
